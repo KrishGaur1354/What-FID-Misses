@@ -1,0 +1,7 @@
+engine,ms_per_motion,J_per_motion,FID,jerk_vs_FP32,valid,J_per_valid_motion
+FP32 strict,224,2.84,0.090,,27.5%,10.3
+FP32 strict gated,224,2.83,0.090,,27.9%,10.1
+FP16,134,1.49,0.087,+14.7%,25.9%,5.8
+FP16 gated,133,1.49,0.089,+0.7%,28.4%,5.3
+8-bit steps 1-8 gated,148,1.66,0.244,+13.2%,,
+8-bit all steps gated,152,1.70,2.05,+719%,,

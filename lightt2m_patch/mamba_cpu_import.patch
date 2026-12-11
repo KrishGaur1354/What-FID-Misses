@@ -1,0 +1,21 @@
+diff --git a/mamba/mamba_ssm/__init__.py b/mamba/mamba_ssm/__init__.py
+index ce4c82e..c22ed51 100644
+--- a/mamba/mamba_ssm/__init__.py
++++ b/mamba/mamba_ssm/__init__.py
+@@ -2,6 +2,11 @@ __version__ = "2.0.3"
+ 
+ from mamba_ssm.ops.selective_scan_interface import selective_scan_fn, mamba_inner_fn
+ from mamba_ssm.modules.mamba_simple import Mamba
+-from mamba_ssm.modules.mamba2 import Mamba2
+-from mamba_ssm.models.mixer_seq_simple import MambaLMHeadModel
+-from mamba_ssm.modules.bi_mamba import BiMamba
+\ No newline at end of file
++# CPU-port: the modules below pull in CUDA/Triton SSD kernels and are not used by
++# the Light-T2M denoiser (which only needs `Mamba`). Guarded so CPU import works.
++try:
++    from mamba_ssm.modules.mamba2 import Mamba2
++    from mamba_ssm.models.mixer_seq_simple import MambaLMHeadModel
++    from mamba_ssm.modules.bi_mamba import BiMamba
++except Exception:
++    Mamba2 = MambaLMHeadModel = BiMamba = None
+\ No newline at end of file

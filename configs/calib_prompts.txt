@@ -1,0 +1,42 @@
+# Hand-written motion descriptions for data-free calibration (tools/calibrate.py --source prompts).
+# Written from scratch for this project; none is copied from HumanML3D, KIT-ML or any dataset.
+a person walks forward at a normal pace
+someone walks slowly in a circle
+a person walks backwards a few steps and stops
+a man jogs forward then slows to a walk
+a person runs in place
+someone sprints forward and comes to a stop
+a person jumps up once with both feet
+someone hops on the left foot three times
+a person jumps forward over an obstacle
+a person sits down on a chair
+someone stands up from a seated position
+a person kneels on one knee and gets back up
+a person bends down to pick something up from the floor
+someone lifts a box and puts it on a shelf
+a person throws a ball with the right hand
+someone swings a bat with both hands
+a person waves with the left hand
+a man claps his hands several times
+a person raises both arms above the head and lowers them
+someone stretches their arms out to the sides
+a person turns around to the left
+someone spins once on the spot
+a person steps to the right, then to the left
+a person walks up a flight of stairs
+someone walks down some steps carefully
+a person kicks with the right leg
+someone punches forward with alternating fists
+a person crouches down and stays low
+a person does a squat and stands back up
+someone leans forward and touches their toes
+a person dances, shifting weight from foot to foot
+a person stands still and looks around
+someone crawls forward on hands and knees
+a person lies down on the ground
+a person stumbles forward and regains balance
+someone marches forward swinging their arms
+a person side steps along a line
+a person walks forward while carrying something heavy
+someone balances on one leg
+a person shakes both hands in front of the body

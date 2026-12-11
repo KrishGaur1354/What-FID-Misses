@@ -1,0 +1,22 @@
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+
+# third-party code, checkpoints and data: obtained separately (README)
+vendor/
+checkpoints/
+deps/
+data/
+results/
+logs/
+
+# model files and motion arrays (dataset motion must never be committed)
+*.ckpt
+*.pt
+*.pth
+*.engine
+*.onnx
+*.npz
+*.npy
+!output_examples/motions/*.npy

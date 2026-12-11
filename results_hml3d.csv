@@ -1,0 +1,9 @@
+configuration,quantization,FID,bone_length_violation,jerk,foot_sliding,penetration,source
+FP32,none,0.037,0.129,83.4 m/s^3,0.621 m/s,0.97 mm,Table II
+GPTQ W6,weights 6 bits (mean of 3 calibration seeds),0.044,+8%,+1%,+2%,+2%,Table II
+GPTQ W5,weights 5 bits (mean of 3 calibration seeds),0.070,+31%,+2%,+6%,+170%,Table II
+GPTQ W4,weights 4 bits (mean of 3 calibration seeds),0.154,+67%,+2%,+20%,+395%,Table II
+W8A32,max-abs weights 8 bits,0.048,+3%,0%,+2%,+11%,Table IV
+W8A8 all steps,8-bit activations on all 10 steps,0.665,+132%,+611%,+263%,+400%,Table IV
+W8A8 all steps gated,guidance off on step 10,0.275,+58%,+90%,+36%,+82%,Table IV
+W8A8 1-8 half 9-10 gated,8-bit activations steps 1-8; FP16 steps 9-10; guidance off on step 10,0.076,+11%,+3%,+1%,+21%,Table IV
